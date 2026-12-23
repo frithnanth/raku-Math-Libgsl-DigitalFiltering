@@ -1,6 +1,8 @@
 Revision history for Math-Libgsl-DigitalFiltering
 
 {{$NEXT}}
+
+0.0.3  2026-12-23T18:04:57Z
     - Add support for MacOS
 
 0.0.2  2022-12-07T19:37:18+01:00
