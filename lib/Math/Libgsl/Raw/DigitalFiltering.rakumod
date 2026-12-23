@@ -6,17 +6,10 @@ use Math::Libgsl::Raw::Matrix :ALL;
 use Math::Libgsl::Raw::Matrix::Int32 :ALL;
 use Math::Libgsl::Raw::MovingWindow;
 use NativeCall;
+use Math::Libgsl::Constants;
 
 sub LIB {
-  run('/sbin/ldconfig', '-p', :chomp, :out)
-    .out
-    .slurp(:close)
-    .split("\n")
-    .grep(/^ \s+ libgsl\.so\. \d+ /)
-    .sort
-    .head
-    .comb(/\S+/)
-    .head;
+  $DYLIB-LOC
 }
 
 class gsl_filter_gaussian_workspace is repr('CStruct') is export {

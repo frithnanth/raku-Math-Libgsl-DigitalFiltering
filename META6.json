@@ -6,11 +6,11 @@
   "build-depends": [
   ],
   "depends": [
-    "Math::Libgsl::Constants",
-    "Math::Libgsl::Matrix",
-    "Math::Libgsl::Random",
-    "Math::Libgsl::MovingWindow",
-    "Math::Libgsl::RandomDistribution"
+    "Math::Libgsl::Constants:ver<0.0.14+>",
+    "Math::Libgsl::Matrix:ver<0.6.4+>",
+    "Math::Libgsl::Random:ver<0.1.2+>",
+    "Math::Libgsl::MovingWindow:ver<0.0.5+>",
+    "Math::Libgsl::RandomDistribution:ver<0.0.5+>"
   ],
   "description": "An interface to libgsl, the Gnu Scientific Library - Digital Filtering",
   "license": "Artistic-2.0",
