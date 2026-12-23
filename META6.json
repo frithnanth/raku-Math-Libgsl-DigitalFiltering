@@ -22,7 +22,7 @@
   },
   "resources": [
   ],
-  "source-url": "git://github.com/frithnanth/raku-Math-Libgsl-DigitalFiltering.git",
+  "source-url": "https://github.com/frithnanth/raku-Math-Libgsl-DigitalFiltering.git",
   "tags": [
     "math",
     "nativecall"

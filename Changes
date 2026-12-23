@@ -1,6 +1,7 @@
 Revision history for Math-Libgsl-DigitalFiltering
 
 {{$NEXT}}
+    - Add support for MacOS
 
 0.0.2  2022-12-07T19:37:18+01:00
     - Use zef ecosystem
